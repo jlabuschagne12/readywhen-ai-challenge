@@ -127,6 +127,14 @@ export async function getMailbox(id: MailboxId): Promise<Mailbox> {
   return { id, owner: row.owner, timeZone: row.time_zone, now: row.now.toISOString() }
 }
 
+// Removes a forked copy and, through the foreign key, all its messages.
+// "main" is the default mailbox everyone shares, so it can't be deleted.
+export async function deleteMailbox(id: MailboxId): Promise<void> {
+  if (id === 'main') throw new Invalid('the main mailbox cannot be deleted')
+  const rows = await sql`delete from mail.mailbox where id = ${id} returning id`
+  if (rows.length === 0) throw new NotFound(`no mailbox ${id}`)
+}
+
 export async function search(id: MailboxId, q: SearchQuery): Promise<{ messages: MessageSummary[]; nextPageToken: string | null }> {
   await getMailbox(id)
   const like = (s: string) => `%${s.replace(/[\\%_]/g, '\\$&')}%`

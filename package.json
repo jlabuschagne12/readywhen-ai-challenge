@@ -2,7 +2,9 @@
   "name": "readywhen-ai-challenge",
   "private": true,
   "type": "module",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
     "db": "docker compose up -d postgres",
     "dev:web": "next dev -p 3000",
@@ -11,7 +13,10 @@
     "build:agent": "mastra build --dir src/mastra",
     "start:web": "next start -p 3000",
     "start:agent": "node .mastra/output/index.mjs",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "eval": "tsx --env-file=.env evals/run.ts",
+    "eval:graders": "tsx evals/check-graders.ts",
+    "eval:compare": "tsx evals/compare.ts"
   },
   "dependencies": {
     "@mastra/core": "1.79.0",
@@ -28,6 +33,7 @@
     "@types/node": "24.19.2",
     "@types/react": "19.3.0",
     "mastra": "1.35.0",
+    "tsx": "^4.20.6",
     "typescript": "5.9.3"
   }
 }

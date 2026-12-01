@@ -8,6 +8,7 @@ It follows Gmail's model: a draft is a message with the `DRAFT` label, archiving
 |---|---|
 | `POST /api/mailboxes` | Create a fresh copy of Elena's inbox. Returns `{ id, owner, timeZone, now }`. |
 | `GET /` | The mailbox: owner, time zone and its current time. |
+| `DELETE /` | Delete a forked mailbox and all its messages. `main` can't be deleted. |
 | `GET /messages` | Search, newest first. Query: `text`, `from`, `to`, `subject`, `label`, `threadId`, `unread`, `hasAttachments`, `after`, `before` (YYYY-MM-DD, `before` exclusive), `limit` (1 to 100, default 20), `pageToken`. Returns `{ messages, nextPageToken }` with summaries (a `snippet` instead of `body`). Trash is excluded unless `label=TRASH`. |
 | `GET /messages/:id` | One message in full. |
 | `GET /threads/:id` | Every message in a conversation, oldest first. |

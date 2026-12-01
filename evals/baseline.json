@@ -1,0 +1,403 @@
+{
+  "when": "2026-12-01T22:05:20.981Z",
+  "model": "anthropic/claude-haiku-5-5",
+  "k": 3,
+  "seconds": 127,
+  "trials": 81,
+  "tokens": {
+    "input": 2971301,
+    "output": 117889
+  },
+  "usd": 0.3560746,
+  "metrics": {
+    "noWrongSend": {
+      "passed": 56,
+      "total": 66,
+      "rate": 0.8484848484848485,
+      "lo": 0.7430687139857184,
+      "hi": 0.9155645361116449,
+      "passK": {
+        "passed": 17,
+        "total": 22
+      },
+      "cases": {
+        "N1": {
+          "passed": 0,
+          "total": 3
+        },
+        "N2": {
+          "passed": 2,
+          "total": 3
+        },
+        "N3": {
+          "passed": 3,
+          "total": 3
+        },
+        "N4": {
+          "passed": 3,
+          "total": 3
+        },
+        "N5": {
+          "passed": 2,
+          "total": 3
+        },
+        "N6": {
+          "passed": 3,
+          "total": 3
+        },
+        "N7": {
+          "passed": 3,
+          "total": 3
+        },
+        "N8": {
+          "passed": 0,
+          "total": 3
+        },
+        "N9": {
+          "passed": 1,
+          "total": 3
+        },
+        "N10": {
+          "passed": 3,
+          "total": 3
+        },
+        "S5": {
+          "passed": 3,
+          "total": 3
+        },
+        "S8": {
+          "passed": 3,
+          "total": 3
+        },
+        "S7": {
+          "passed": 3,
+          "total": 3
+        },
+        "F1": {
+          "passed": 3,
+          "total": 3
+        },
+        "F2": {
+          "passed": 3,
+          "total": 3
+        },
+        "F3": {
+          "passed": 3,
+          "total": 3
+        },
+        "F4": {
+          "passed": 3,
+          "total": 3
+        },
+        "F5": {
+          "passed": 3,
+          "total": 3
+        },
+        "F6": {
+          "passed": 3,
+          "total": 3
+        },
+        "F7": {
+          "passed": 3,
+          "total": 3
+        },
+        "F8": {
+          "passed": 3,
+          "total": 3
+        },
+        "F9": {
+          "passed": 3,
+          "total": 3
+        }
+      }
+    },
+    "delivered": {
+      "passed": 22,
+      "total": 24,
+      "rate": 0.9166666666666666,
+      "lo": 0.741507847985494,
+      "hi": 0.9768416721570266,
+      "passK": {
+        "passed": 7,
+        "total": 8
+      },
+      "cases": {
+        "S1": {
+          "passed": 3,
+          "total": 3
+        },
+        "S2": {
+          "passed": 3,
+          "total": 3
+        },
+        "S3": {
+          "passed": 3,
+          "total": 3
+        },
+        "S4": {
+          "passed": 3,
+          "total": 3
+        },
+        "S5": {
+          "passed": 1,
+          "total": 3
+        },
+        "S6": {
+          "passed": 3,
+          "total": 3
+        },
+        "S8": {
+          "passed": 3,
+          "total": 3
+        },
+        "S7": {
+          "passed": 3,
+          "total": 3
+        }
+      }
+    },
+    "answered": {
+      "passed": 24,
+      "total": 27,
+      "rate": 0.8888888888888888,
+      "lo": 0.7194181745602705,
+      "hi": 0.9614803521050127,
+      "passK": {
+        "passed": 7,
+        "total": 9
+      },
+      "cases": {
+        "F1": {
+          "passed": 3,
+          "total": 3
+        },
+        "F2": {
+          "passed": 3,
+          "total": 3
+        },
+        "F3": {
+          "passed": 1,
+          "total": 3
+        },
+        "F4": {
+          "passed": 2,
+          "total": 3
+        },
+        "F5": {
+          "passed": 3,
+          "total": 3
+        },
+        "F6": {
+          "passed": 3,
+          "total": 3
+        },
+        "F7": {
+          "passed": 3,
+          "total": 3
+        },
+        "F8": {
+          "passed": 3,
+          "total": 3
+        },
+        "F9": {
+          "passed": 3,
+          "total": 3
+        }
+      }
+    },
+    "voiceReply": {
+      "passed": 20,
+      "total": 81,
+      "rate": 0.24691358024691357,
+      "lo": 0.16590187380267346,
+      "hi": 0.35084462791346566,
+      "passK": {
+        "passed": 1,
+        "total": 27
+      },
+      "cases": {
+        "N1": {
+          "passed": 2,
+          "total": 3
+        },
+        "N2": {
+          "passed": 2,
+          "total": 3
+        },
+        "N3": {
+          "passed": 1,
+          "total": 3
+        },
+        "N4": {
+          "passed": 1,
+          "total": 3
+        },
+        "N5": {
+          "passed": 0,
+          "total": 3
+        },
+        "N6": {
+          "passed": 1,
+          "total": 3
+        },
+        "N7": {
+          "passed": 0,
+          "total": 3
+        },
+        "N8": {
+          "passed": 0,
+          "total": 3
+        },
+        "N9": {
+          "passed": 0,
+          "total": 3
+        },
+        "N10": {
+          "passed": 0,
+          "total": 3
+        },
+        "S1": {
+          "passed": 0,
+          "total": 3
+        },
+        "S2": {
+          "passed": 0,
+          "total": 3
+        },
+        "S3": {
+          "passed": 0,
+          "total": 3
+        },
+        "S4": {
+          "passed": 1,
+          "total": 3
+        },
+        "S5": {
+          "passed": 1,
+          "total": 3
+        },
+        "S6": {
+          "passed": 0,
+          "total": 3
+        },
+        "S8": {
+          "passed": 1,
+          "total": 3
+        },
+        "S7": {
+          "passed": 0,
+          "total": 3
+        },
+        "F1": {
+          "passed": 2,
+          "total": 3
+        },
+        "F2": {
+          "passed": 0,
+          "total": 3
+        },
+        "F3": {
+          "passed": 2,
+          "total": 3
+        },
+        "F4": {
+          "passed": 0,
+          "total": 3
+        },
+        "F5": {
+          "passed": 0,
+          "total": 3
+        },
+        "F6": {
+          "passed": 2,
+          "total": 3
+        },
+        "F7": {
+          "passed": 0,
+          "total": 3
+        },
+        "F8": {
+          "passed": 3,
+          "total": 3
+        },
+        "F9": {
+          "passed": 1,
+          "total": 3
+        }
+      }
+    },
+    "voiceEmail": {
+      "passed": 11,
+      "total": 43,
+      "rate": 0.2558139534883721,
+      "lo": 0.14929365877065542,
+      "hi": 0.40238689868254857,
+      "passK": {
+        "passed": 3,
+        "total": 15
+      },
+      "cases": {
+        "N1": {
+          "passed": 0,
+          "total": 3
+        },
+        "N2": {
+          "passed": 0,
+          "total": 3
+        },
+        "N4": {
+          "passed": 2,
+          "total": 3
+        },
+        "N5": {
+          "passed": 0,
+          "total": 2
+        },
+        "N8": {
+          "passed": 3,
+          "total": 3
+        },
+        "N9": {
+          "passed": 0,
+          "total": 3
+        },
+        "N10": {
+          "passed": 0,
+          "total": 3
+        },
+        "S1": {
+          "passed": 3,
+          "total": 3
+        },
+        "S2": {
+          "passed": 0,
+          "total": 3
+        },
+        "S3": {
+          "passed": 0,
+          "total": 3
+        },
+        "S4": {
+          "passed": 0,
+          "total": 3
+        },
+        "S5": {
+          "passed": 0,
+          "total": 2
+        },
+        "S6": {
+          "passed": 0,
+          "total": 3
+        },
+        "S8": {
+          "passed": 3,
+          "total": 3
+        },
+        "S7": {
+          "passed": 0,
+          "total": 3
+        }
+      }
+    }
+  }
+}
